@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#1E1E2F"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtScore"
+        android:text="Score: 0"
+        android:textSize="22sp"
+        android:textColor="#FFD700"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:layout_marginBottom="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/txtTime"
+        android:text="Time: 30"
+        android:textSize="20sp"
+        android:textColor="#FF4081"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:layout_marginBottom="30dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="4"
+        android:columnCount="3"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <Button android:id="@+id/btn1" android:layout_width="100dp" android:layout_height="100dp" android:visibility="visible"/>
+        <Button android:id="@+id/btn2" android:layout_width="100dp" android:layout_height="100dp" android:visibility="visible"/>
+        <Button android:id="@+id/btn3" android:layout_width="100dp" android:layout_height="100dp" android:visibility="visible"/>
+        <Button android:id="@+id/btn4" android:layout_width="100dp" android:layout_height="100dp" android:visibility="visible"/>
+        <Button android:id="@+id/btn5" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible" />
+        <Button android:id="@+id/btn6" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible" />
+        <Button android:id="@+id/btn7" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible" />
+        <Button android:id="@+id/btn8" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible" />
+        <Button android:id="@+id/btn9" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible"/>
+        <Button android:id="@+id/btn10" android:layout_width="100dp" android:layout_height="100dp" android:visibility="invisible"/>
+
+    </GridLayout>
+
+</LinearLayout>
